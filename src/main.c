@@ -10,7 +10,7 @@ int main(int argc, char *argv[]) {
 
     char user_input[1024] = '';
     fgets(user_input, sizeof(user_input), stdin);
-    user_input[strlen(user_input, -1³)] = '\0';
+    user_input[strlen(user_input, -1)] = '\0';
 
     printf("%s: command not found", user_input);
 
