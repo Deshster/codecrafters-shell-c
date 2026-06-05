@@ -8,7 +8,7 @@ int main(int argc, char *argv[]) {
 
     printf("$ ");
 
-    char user_input[1024] = '';
+    char user_input[1024];
     fgets(user_input, sizeof(user_input), stdin);
     user_input[strcspn(user_input, "\n")] = '\0';
 
