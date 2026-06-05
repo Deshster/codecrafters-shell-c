@@ -8,7 +8,7 @@ int main(int argc, char *argv[]) {
   // TODO: Uncomment the code below to pass the first stage
   printf("$ ");
 
-  char user_input[] = '';
+  char user_input[1024] = '';
   fgets(user_input, stdin);
 
   printf("%s: command not found", user_input);
