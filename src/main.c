@@ -5,7 +5,7 @@
 int main(int argc, char *argv[]) {
     // Flush after every printf
     setbuf(stdout, NULL);
-    while(
+    while(true) {
         printf("$ ");
 
         char user_input[1024];
@@ -13,7 +13,7 @@ int main(int argc, char *argv[]) {
         user_input[strcspn(user_input, "\n")] = '\0';
 
         printf("%s: command not found\n", user_input);
-    )
+    }
 
     return 0;
 }
