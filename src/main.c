@@ -12,8 +12,10 @@ int main(int argc, char *argv[]) {
         fgets(user_input, sizeof(user_input), stdin);
         user_input[strcspn(user_input, "\n")] = '\0';
 
+        if (user_input != "exit") {
         printf("%s: command not found\n", user_input);
-    }
-
-    return 0;
+        }
+        else {
+        return 0;
+        }
 }
