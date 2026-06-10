@@ -16,7 +16,7 @@ int main(int argc, char *argv[]) {
         } else if (strncmp(user_input, "echo ", 5) == 0) {
             printf("%s\n", user_input + 5); 
         } else if (strncmp(user_input, "type", 5) == 0) {
-            if (strcmp(user_input + 5, "exit") == 0) {
+            if (strcmp(user_input, "exit")) {
                 printf("%s is a shell builtin\n", user_input + 5);
             } else {
                 printf("%s: not found\n", user_input + 5);
