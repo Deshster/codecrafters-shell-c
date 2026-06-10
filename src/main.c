@@ -19,10 +19,10 @@ int main(int argc, char *argv[]) {
         } else if (strcmp(command, "echo ") == 0) {
             printf("%s\n", args); 
         } else if (strcmp(command, "type") == 0) {
-            if (strcmp(args, "exit") || strcmp(args, "echo") || strcmp(args, "type")) {
-                printf("%s is a shell builtin\n", user_input + 5);
+            if (!strcmp(args, "exit") || !strcmp(args, "echo") || !strcmp(args, "type")) {
+                printf("%s is a shell builtin\n", args);
             } else {
-                printf("%s: not found\n", user_input + 5);
+                printf("%s: not found\n", args);
             }
         } else {
             printf("%s: command not found\n", user_input);
