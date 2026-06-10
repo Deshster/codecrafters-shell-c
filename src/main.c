@@ -16,7 +16,7 @@ int main(int argc, char *argv[]) {
 
         if (strcmp(command, "exit") == 0) {
             break;
-        } else if (strcmp(command, "echo ") == 0) {
+        } else if (strcmp(command, "echo") == 0) {
             printf("%s\n", args); 
         } else if (strcmp(command, "type") == 0) {
             if (!strcmp(args, "exit") || !strcmp(args, "echo") || !strcmp(args, "type")) {
