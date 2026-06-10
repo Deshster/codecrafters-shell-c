@@ -12,7 +12,7 @@ int main(int argc, char *argv[]) {
         user_input[strcspn(user_input, "\n")] = '\0';
         
         char *command = strtok(user_input, " ");
-        char *args = strtok(NULL, " ");
+        char *args = strtok(NULL, "");
 
         if (strcmp(command, "exit") == 0) {
             break;
