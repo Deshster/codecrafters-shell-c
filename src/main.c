@@ -1,11 +1,10 @@
 #include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
 
 int main(int argc, char *argv[]) {
     // Flush after every printf
     setbuf(stdout, NULL);
-    while(true) {
+    while(1 == 1) {
         printf("$ ");
 
         char user_input[1024];
@@ -13,10 +12,12 @@ int main(int argc, char *argv[]) {
         user_input[strcspn(user_input, "\n")] = '\0';
 
         if (strcmp(user_input, "exit") == 0) {
-        return 0;
+        break;
+        } else if (strncmp(user_input, "echo ", 5) == 0) {
+           printf("%s\n", user_input + 5); 
         } else {
         printf("%s: command not found\n", user_input);
         }
     }
-return 0;
+    return 0;
 }
